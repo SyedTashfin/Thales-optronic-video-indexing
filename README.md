@@ -2,6 +2,10 @@
 
 A full‑stack video intelligence platform that converts unstructured video into a searchable, analyst‑friendly index of entities, timelines, frames, and transcripts. The system extracts frames, detects entities, aggregates time ranges, generates reports (JSON/PDF/CSV), and provides a web UI for upload, inspection, and unified search.
 
+**Public-safe walkthrough (45 seconds):** [open the interactive architecture replay](docs/public-demo/index.html). **It uses fictional placeholders and no live model, network or paid-service call. It is not a recording of Thales data, footage, detections, transcripts or reports.**
+
+**Confidentiality boundary:** the public repository documents the architecture and generic pipeline only. Project media, report outputs and any environment-specific credentials are deliberately excluded from the public demonstration.
+
 ## Recruiter snapshot
 - AI/computer-vision product with clear end-to-end pipeline ownership
 - Demonstrates backend orchestration, asynchronous processing, semantic search, and report generation

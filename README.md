@@ -2,7 +2,7 @@
 
 A full‑stack video intelligence platform that converts unstructured video into a searchable, analyst‑friendly index of entities, timelines, frames, and transcripts. The system extracts frames, detects entities, aggregates time ranges, generates reports (JSON/PDF/CSV), and provides a web UI for upload, inspection, and unified search.
 
-**Public-safe walkthrough (45 seconds):** [open the interactive architecture replay](docs/public-demo/index.html). **It uses fictional placeholders and no live model, network or paid-service call. It is not a recording of Thales data, footage, detections, transcripts or reports.**
+**Public-safe demonstration:** [watch the 45-second sanitized architecture walkthrough](docs/public-demo/sanitized-architecture-walkthrough.mp4) · [captions](docs/public-demo/sanitized-architecture-walkthrough.en.vtt) · [interactive walkthrough source](docs/public-demo/index.html). **It uses fictional placeholders and no live model, network or paid-service call. It is not a recording of Thales data, footage, detections, transcripts or reports.**
 
 **Confidentiality boundary:** the public repository documents the architecture and generic pipeline only. Project media, report outputs and any environment-specific credentials are deliberately excluded from the public demonstration.
 

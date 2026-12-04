@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00.000 --> 00:07.500
+Sanitized architecture walkthrough. Fictional placeholders only; no Thales data, footage, detections, transcripts or reports are shown.
+
+00:07.500 --> 00:15.000
+A bounded ingest request creates an asynchronous processing job, keeping heavy work off the browser request path.
+
+00:15.000 --> 00:22.500
+Celery workers extract frames through ffmpeg and report progress through the queue-backed job workflow.
+
+00:22.500 --> 00:30.000
+Vision, OCR and speech paths provide evidence inputs. They do not independently produce an analyst conclusion.
+
+00:30.000 --> 00:37.500
+Aggregation turns frame-level signals into confidence-backed entity intervals and structured report data.
+
+00:37.500 --> 00:45.000
+Prepared entity and transcript material supports search; the UI exposes timeline, frames, report and export paths for analyst review.

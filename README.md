@@ -1,4 +1,4 @@
-# Thales Optronic Video Indexing Pipeline
+# Thales Optronic Video Indexing — AI Video Intelligence Pipeline
 
 A full‑stack video intelligence platform that converts unstructured video into a searchable, analyst‑friendly index of entities, timelines, frames, and transcripts. The system extracts frames, detects entities, aggregates time ranges, generates reports (JSON/PDF/CSV), and provides a web UI for upload, inspection, and unified search.
 
@@ -381,3 +381,11 @@ Confidence:
 ## License
 
 Internal / academic use. See LICENSE.
+
+## Related work and links
+
+Part of a documented engineering portfolio; every claim here is checkable against the code.
+
+- **Other projects:** [OpsPilot](https://github.com/SyedTashfin/OpsPilot) · [LLM Council](https://github.com/SyedTashfin/Local-Multi-LLM-Orchestrator) · [Multi-Tenant GitOps Lab](https://github.com/SyedTashfin/Outsight-MultiTenant-GitOps-Lab) · [Cloud Analytics ML Pipeline](https://github.com/SyedTashfin/Cloud-Analytics-ML-Pipeline)
+- **Profile:** [github.com/SyedTashfin](https://github.com/SyedTashfin) · [syedtashfin.com](https://syedtashfin.com)
+- **Upstream open source:** [contribution record](https://syedtashfin.com/open-source)

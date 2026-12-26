@@ -1,4 +1,4 @@
-# Thales Video Indexing
+# Thales Video Indexing (team project)
 
 [![Repository quality](https://github.com/SyedTashfin/Thales-optronic-video-indexing/actions/workflows/quality.yml/badge.svg)](https://github.com/SyedTashfin/Thales-optronic-video-indexing/actions/workflows/quality.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -10,7 +10,7 @@ result to the associated timestamp, frame or transcript.
 
 The repository demonstrates the software architecture of that prototype:
 a React client, FastAPI service, asynchronous Celery/Redis processing,
-SQLite metadata and local report files. It is an team project, not
+SQLite metadata and local report files. It is a team project, not
 a production deployment, a product endorsement, or evidence of individual
 sole authorship.
 
@@ -44,6 +44,16 @@ components. Reports can be represented as JSON, PDF and CSV.
 
 [Architecture overview](docs/ARCHITECTURE.md) · [API reference](docs/API.md)
 
+## Engineering decisions
+
+| Decision | Intended value | Trade-off |
+| --- | --- | --- |
+| Separate HTTP handling from long-running jobs with Celery and Redis | Keeps the request/response path apart from background processing and lets the interface show job progress. | Adds coordination, queue and worker-failure concerns; recovery and throughput under load are not established by this repository's CI. |
+| Store metadata in SQLite and export local report files | Makes the prototype inspectable without requiring a separate database service or object storage. | Concurrent writes, access controls, retention and distributed storage would need separate design and verification for a real deployment. |
+| Run metadata/serialization checks independently from inference | Gives reviewers a reproducible software-quality check without model downloads, real media or API credentials. | It does not evaluate model performance, real media, or the end-to-end processing pipeline. |
+
+The intended workflow reduces the need to browse the entire recording manually, but no measured time saving, accuracy, scalability or customer adoption is asserted.
+
 ## Verify without models or customer data
 
 This is the recommended first step for reviewers. It runs the existing
@@ -70,7 +80,7 @@ npm run build
 npm audit --audit-level=low
 ```
 
-The [CI workflow](.github/workflows/quality.yml) runs these checks on pull
+The [December 26, 2026 main CI run](https://github.com/SyedTashfin/Thales-optronic-video-indexing/actions/runs/51997458245) passed the four quality jobs (deterministic Python checks, frontend build/audit, current-source secret pattern scan and Compose configuration). The [CI workflow](.github/workflows/quality.yml) runs these checks on pull
 requests and main, validates Docker Compose configuration, and scans the
 tracked source for secret patterns without printing matched values.
 These checks do **not** establish model accuracy, image-recognition

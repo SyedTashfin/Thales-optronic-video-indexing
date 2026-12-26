@@ -1,8 +1,8 @@
-# Architecture — Thales Video Indexing
+# Architecture — Thales Video Indexing (team project)
 
 ## System Overview
 
-This project is a full‑stack video intelligence platform:
+This team-built prototype demonstrates a full-stack video-metadata workflow. This document describes the existing software structure, not an operational deployment, and its routes are not a verified production authorization boundary. See [engineering decisions and limitations](../README.md#engineering-decisions).
 
 ```
               ┌────────────────────────────────────────┐
@@ -36,7 +36,7 @@ This project is a full‑stack video intelligence platform:
 ### 1) Frontend
 - **Routes**: `/`, `/videos`, `/videos/:id`, `/upload`, `/search`, `/share/:token`
 - **Core UX**: upload (file/URL), progress view, timeline, frame gallery, transcript, search
-- **Share mode**: public read‑only report view
+- **Share mode**: prototype read-only report route; do not expose it publicly or use it for real restricted media.
 
 ### 2) Backend API
 - Stores video metadata in SQLite

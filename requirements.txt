@@ -4,7 +4,7 @@ torchvision>=0.15.0
 accelerate>=1.10.0
 opencv-python>=4.8.0
 ffmpeg-python>=0.2.0
-pandas>=2.2.2
+pandas>=2.3.3
 pillow>=11.0.0
 numpy<2
 mistralai>=1.0.0

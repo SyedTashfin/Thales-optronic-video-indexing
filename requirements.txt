@@ -6,7 +6,7 @@ opencv-python>=4.8.0
 ffmpeg-python>=0.2.0
 pandas>=2.2.2
 pillow>=11.0.0
-numpy<2
+numpy<3
 mistralai>=1.0.0
 python-dotenv>=1.0.0
 yt-dlp>=2024.12.30

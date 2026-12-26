@@ -1,16 +1,16 @@
-# Thales Optronic Video Indexing
+# Thales Video Indexing
 
 [![Repository quality](https://github.com/SyedTashfin/Thales-optronic-video-indexing/actions/workflows/quality.yml/badge.svg)](https://github.com/SyedTashfin/Thales-optronic-video-indexing/actions/workflows/quality.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Finding a moment in a long recording means manually watching hours of footage.
-This academic team project explored an alternative: convert unstructured video
+This team project explored an alternative: convert unstructured video
 into structured, searchable metadata, then let an analyst jump from a search
 result to the associated timestamp, frame or transcript.
 
 The repository demonstrates the software architecture of that prototype:
 a React client, FastAPI service, asynchronous Celery/Redis processing,
-SQLite metadata and local report files. It is an academic team project, not
+SQLite metadata and local report files. It is an team project, not
 a production deployment, a product endorsement, or evidence of individual
 sole authorship.
 
@@ -109,7 +109,7 @@ has been checked and what remains outside scope.
 |---|---|
 | `frontend/` | React/TypeScript client |
 | `backend/` | API and background processing |
-| `thales/` | Earlier academic command-line components |
+| `thales/` | Earlier command-line components |
 | `tests/` | Deterministic unit tests for metadata transformations |
 | `docs/public-demo/` | Fictional, sanitized demonstration |
 | `data/`, `reports/` | Local runtime outputs; do not commit new generated data |
@@ -120,7 +120,7 @@ media, reports or other third-party information.
 
 ## Limits and attribution
 
-This repository is an academic engineering prototype, not a certified
+This repository is a team-built engineering prototype, not a certified
 production system. The lightweight tests do not establish end-to-end video
 processing, model quality, latency, throughput, data rights, or security
 of a publicly hosted service. No measured model-performance or business

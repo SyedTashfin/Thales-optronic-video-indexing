@@ -1,0 +1,5 @@
+# Minimal, model-free dependencies for the existing deterministic unit tests.
+pytest==9.0.3
+numpy==1.26.4
+opencv-python-headless==4.11.0.86
+python-dotenv==1.2.4

@@ -25,6 +25,8 @@ venv/
 *.safetensors
 
 # Runtime data (frames, reports, db, index, uploaded media)
+# Legacy tracked examples are not removed by this ignore rule.
+/reports/
 backend/data/
 data/entity_indexing/
 ui/work/

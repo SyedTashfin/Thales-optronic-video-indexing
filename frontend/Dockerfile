@@ -1,9 +1,9 @@
-FROM node:20-alpine
+FROM node:22.24.0-alpine
 
 WORKDIR /app
 
 COPY package.json package-lock.json* /app/
-RUN npm install
+RUN npm ci --ignore-scripts
 
 COPY . /app
 
